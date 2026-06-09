@@ -1,29 +1,21 @@
 "use client";
 
-import Image from "next/image";
 import { AnimateIn } from "@/components/ui/AnimateIn";
-import { images } from "@/lib/images";
+import { AvatarPlaceholder } from "@/components/visuals/AvatarPlaceholder";
 
 export function FounderQuote() {
   return (
-    <section className="bg-surface py-20 sm:py-28">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section className="bg-surface py-section-sm sm:py-section">
+      <div className="mx-auto max-w-container px-[30px]">
         <AnimateIn>
-          <div className="mx-auto flex max-w-4xl flex-col items-center gap-8 text-center sm:flex-row sm:text-left">
-            <div className="relative h-48 w-48 shrink-0 overflow-hidden rounded-3xl">
-              <Image
-                src={images.founderAvatar}
-                alt="Founder"
-                fill
-                className="object-cover"
-              />
-            </div>
+          <div className="mx-auto flex max-w-content flex-col items-center gap-8 text-center sm:flex-row sm:text-left">
+            <AvatarPlaceholder initials="PC" size="lg" />
             <div>
-              <blockquote className="text-xl font-medium leading-relaxed text-dark sm:text-2xl">
-                &ldquo;We built this platform to remove the guesswork from investing
-                and give people clear, data-driven insights.&rdquo;
+              <blockquote className="text-body-lg font-medium leading-relaxed text-dark sm:text-[24px] sm:leading-[1.4]">
+                &ldquo;We built Pawth to remove the guesswork from pet care and
+                give families clear, data-driven health insights.&rdquo;
               </blockquote>
-              <p className="mt-4 text-sm font-semibold text-body">
+              <p className="mt-4 text-caption font-semibold text-body">
                 Founder & CEO
               </p>
             </div>

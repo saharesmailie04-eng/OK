@@ -1,49 +1,37 @@
-# FintechX
+# Pawth
 
-A clean React rebuild of the [FintechX Framer template](https://fintechx-wbs.framer.website/) — built with Next.js, Tailwind CSS, and Framer Motion.
+A clean rebuild of the [FintechX Framer template](https://fintechx-wbs.framer.website/) layout — rebranded and rebuilt for **Pawth**, a pet care platform.
 
-## Stack
+Built with **Next.js 15**, **Tailwind CSS v4**, and **Framer Motion**.
 
-- **Next.js 15** (App Router)
-- **Tailwind CSS v4**
-- **Framer Motion** for scroll and entrance animations
-- **TypeScript**
-
-## Getting started
+## Quick start
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open **http://localhost:3000**
 
-## Project structure
+> If the page won't load, make sure you're on the `cursor/fintechx-rebuild-f75c` branch and ran `npm install` first.
 
-```
-src/
-├── app/              # Next.js app router (layout, page, globals)
-├── components/
-│   ├── layout/       # Navbar, Footer
-│   ├── sections/     # Homepage sections
-│   └── ui/           # Shared UI primitives
-└── lib/
-    ├── content.ts    # All copy and data (easy to customize)
-    ├── images.ts     # Image URLs from Framer CDN
-    └── utils.ts      # cn() helper
-```
+## Workflow
 
-## Customization
+See **[BUILD-WORKFLOW.md](./BUILD-WORKFLOW.md)** for the section-by-section fidelity process:
 
-- **Copy & content**: Edit `src/lib/content.ts`
-- **Images**: Update URLs in `src/lib/images.ts` or replace with local files in `public/`
-- **Colors & fonts**: Tweak design tokens in `src/app/globals.css`
-- **Sections**: Each homepage block lives in `src/components/sections/`
+1. Extract design tokens first (`src/lib/design-tokens.ts`)
+2. Rebuild one section at a time with screenshots
+3. Use CSS-owned visuals — no Framer stock assets
+
+## Customize
+
+| What | Where |
+|------|-------|
+| Copy & data | `src/lib/content.ts` |
+| Design tokens | `src/lib/design-tokens.ts` + `src/app/globals.css` |
+| Pawth visuals | `src/components/visuals/` |
+| Sections | `src/components/sections/` |
 
 ## Deploy
 
-Deploy to [Vercel](https://vercel.com) by connecting this repository. No environment variables required for the static marketing site.
-
-## License
-
-Design inspired by the free [FintechX template by Webestica](https://www.framer.com/marketplace/templates/fintechx/) on Framer Marketplace.
+Connect to [Vercel](https://vercel.com) or run `npm run build && npm run start`.

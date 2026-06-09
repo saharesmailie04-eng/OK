@@ -1,20 +1,18 @@
-import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
+import { PawthLogo } from "@/components/visuals/PawthLogo";
 import { footerLinks, siteConfig } from "@/lib/content";
-import { images } from "@/lib/images";
 
 export function Footer() {
   return (
     <footer className="bg-dark text-white">
       <div className="border-b border-white/10">
-        <div className="mx-auto max-w-7xl px-4 py-16 text-center sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold sm:text-4xl">
-            Ready to invest smarter?
+        <div className="mx-auto max-w-container px-[30px] py-16 text-center">
+          <h2 className="text-section-title text-white">
+            Ready to care smarter?
           </h2>
-          <p className="mx-auto mt-4 max-w-xl text-white/70">
-            A modern platform for smarter portfolio tracking and financial
-            insights.
+          <p className="mx-auto mt-4 max-w-narrow text-body text-white/70">
+            A modern platform for pet health tracking and daily care insights.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             <Button href="#pricing" size="lg">
@@ -32,20 +30,14 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-container px-[30px] py-12">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
           <div className="lg:col-span-2">
-            <Image
-              src={images.logo}
-              alt={siteConfig.name}
-              width={140}
-              height={35}
-              className="h-8 w-auto brightness-0 invert"
-            />
-            <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/60">
+            <PawthLogo inverted />
+            <p className="mt-4 max-w-xs text-caption leading-relaxed text-white/60">
               {siteConfig.description}
             </p>
-            <p className="mt-4 text-sm text-white/60">{siteConfig.email}</p>
+            <p className="mt-4 text-caption text-white/60">{siteConfig.email}</p>
           </div>
 
           {(
@@ -56,13 +48,13 @@ export function Footer() {
             ] as const
           ).map(([title, links]) => (
             <div key={title}>
-              <h3 className="text-sm font-semibold text-white">{title}</h3>
+              <h3 className="text-caption font-semibold text-white">{title}</h3>
               <ul className="mt-4 space-y-3">
                 {links.map((link) => (
                   <li key={link.label}>
                     <Link
                       href={link.href}
-                      className="text-sm text-white/60 transition-colors hover:text-white"
+                      className="text-caption text-white/60 transition-colors hover:text-white"
                     >
                       {link.label}
                     </Link>
@@ -74,11 +66,11 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 sm:flex-row">
-          <p className="text-sm text-white/50">
+          <p className="text-caption text-white/50">
             © {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
           </p>
-          <p className="text-sm text-white/50">
-            Built with care. Inspired by{" "}
+          <p className="text-caption text-white/50">
+            Layout inspired by{" "}
             <a
               href="https://www.framer.com/marketplace/templates/fintechx/"
               target="_blank"

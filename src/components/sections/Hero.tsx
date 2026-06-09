@@ -1,53 +1,59 @@
 "use client";
 
-import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowRight, Play, Shield, Sparkles, Star } from "lucide-react";
+import { ArrowRight, Heart, Play, Shield, Star } from "lucide-react";
 import { Button } from "@/components/ui/Button";
+import { PawthDashboard } from "@/components/visuals/PawthDashboard";
+import { PawthPhoneMockup } from "@/components/visuals/PawthPhoneMockup";
 import { heroBadges, siteConfig } from "@/lib/content";
-import { images } from "@/lib/images";
+import { tokens } from "@/lib/design-tokens";
 
-const badgeIcons = [Star, Shield, Sparkles];
+const badgeIcons = [Star, Shield, Heart];
 
 export function Hero() {
   return (
-    <section className="gradient-hero relative overflow-hidden pt-28 pb-16 sm:pt-32 sm:pb-20">
+    <section className="gradient-hero gradient-hero-glow relative overflow-hidden pt-[120px] pb-[80px] sm:pt-[140px] sm:pb-[100px]">
+      {/* CSS-owned decorative glows — no CDN assets */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div className="absolute -top-20 left-1/4 h-72 w-72 rounded-full bg-primary/10 blur-3xl" />
-        <div className="absolute top-40 right-0 h-96 w-96 rounded-full bg-accent/10 blur-3xl" />
+        <div className="animate-pulse-glow absolute -top-32 left-1/4 h-[400px] w-[400px] rounded-full bg-primary/10 blur-[80px]" />
+        <div className="absolute top-1/3 -right-20 h-[350px] w-[350px] rounded-full bg-accent/8 blur-[100px]" />
         <motion.div
-          animate={{ x: [0, 20, 0], y: [0, -10, 0] }}
-          transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute top-32 left-[10%] h-24 w-40 rounded-full bg-white/60 blur-sm"
+          animate={{ x: [0, 24, 0], y: [0, -12, 0] }}
+          transition={{ duration: 9, repeat: Infinity, ease: "easeInOut" }}
+          className="absolute top-36 left-[8%] h-20 w-36 rounded-full bg-white/50 blur-md"
         />
         <motion.div
-          animate={{ x: [0, -15, 0], y: [0, 8, 0] }}
-          transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute top-48 right-[15%] h-16 w-32 rounded-full bg-white/50 blur-sm"
+          animate={{ x: [0, -18, 0], y: [0, 10, 0] }}
+          transition={{ duration: 11, repeat: Infinity, ease: "easeInOut" }}
+          className="absolute top-52 right-[12%] h-14 w-28 rounded-full bg-surface-blue/60 blur-md"
         />
       </div>
 
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-4xl text-center">
+      <div className="relative mx-auto max-w-container px-[30px]">
+        <div className="mx-auto max-w-content text-center">
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
+            transition={{ duration: tokens.motion.duration, ease: tokens.motion.ease }}
           >
-            <h1 className="text-5xl font-bold leading-[1.05] tracking-tight text-dark sm:text-6xl lg:text-7xl">
-              <span className="block">Finance</span>
+            <h1 className="text-hero font-heading text-dark">
+              <span className="block">Pet Care</span>
               <span className="block text-primary">Platform</span>
             </h1>
-            <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-body sm:text-xl">
+            <p className="mx-auto mt-[30px] max-w-narrow text-body text-[18px] leading-[1.5] sm:text-[20px]">
               {siteConfig.description}
             </p>
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.15 }}
-            className="mt-8 flex flex-wrap items-center justify-center gap-4"
+            transition={{
+              duration: tokens.motion.duration,
+              delay: 0.15,
+              ease: tokens.motion.ease,
+            }}
+            className="mt-[30px] flex flex-wrap items-center justify-center gap-[16px]"
           >
             <Button href="#pricing" size="lg">
               Get started now
@@ -60,54 +66,49 @@ export function Hero() {
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.3 }}
-            className="mt-10 flex flex-wrap items-center justify-center gap-4"
+            transition={{
+              duration: tokens.motion.duration,
+              delay: 0.3,
+              ease: tokens.motion.ease,
+            }}
+            className="mt-[40px] flex flex-wrap items-center justify-center gap-[10px]"
           >
             {heroBadges.map((badge, i) => {
               const Icon = badgeIcons[i];
               return (
                 <div
                   key={badge}
-                  className="glass-card flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-dark"
+                  className="glass-badge flex items-center gap-[10px] rounded-full px-4 py-2 text-caption font-semibold text-dark"
                 >
-                  <Icon size={16} className="text-primary" />
+                  <Icon size={15} className="text-primary" />
                   {badge}
                 </div>
               );
             })}
           </motion.div>
 
-          <p className="mt-6 text-sm text-muted">
-            Trusted by investors and financial teams
+          <p className="mt-[24px] text-caption text-body">
+            Trusted by pet parents and veterinary teams
           </p>
         </div>
 
         <motion.div
-          initial={{ opacity: 0, y: 40 }}
+          initial={{ opacity: 0, y: 48 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.4 }}
-          className="relative mx-auto mt-16 max-w-5xl"
+          transition={{
+            duration: tokens.motion.durationSlow,
+            delay: 0.4,
+            ease: tokens.motion.ease,
+          }}
+          className="relative mx-auto mt-[60px] max-w-content"
         >
-          <div className="overflow-hidden rounded-2xl border border-border bg-white p-2 shadow-2xl shadow-primary/10 sm:rounded-3xl sm:p-3">
-            <Image
-              src={images.heroDashboard}
-              alt="FintechX dashboard preview"
-              width={1600}
-              height={928}
-              className="w-full rounded-xl sm:rounded-2xl"
-              priority
-            />
+          <div className="rounded-[20px] border border-surface-alt bg-white p-2 shadow-card-hover sm:rounded-[30px] sm:p-3">
+            <PawthDashboard />
           </div>
-          <div className="absolute -bottom-6 -right-4 hidden sm:block">
-            <Image
-              src={images.phoneMockup}
-              alt="Mobile app preview"
-              width={195}
-              height={240}
-              className="animate-float drop-shadow-2xl"
-            />
+          <div className="absolute -bottom-4 -right-2 hidden sm:block">
+            <PawthPhoneMockup />
           </div>
         </motion.div>
       </div>

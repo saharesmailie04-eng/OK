@@ -1,20 +1,46 @@
 @import "tailwindcss";
 
+/* ─── Extracted design tokens (fintechx-wbs.framer.website) ─── */
 @theme inline {
   --color-primary: #0099ff;
-  --color-primary-dark: #0077cc;
+  --color-primary-dark: #007acc;
+  --color-primary-light: #5290f4;
+  --color-accent: #3b82f6;
+  --color-accent-alt: #406ae4;
   --color-dark: #1d1d1d;
+  --color-dark-soft: #323232;
   --color-body: #4d585f;
-  --color-muted: #94a3b8;
+  --color-muted: #bababa;
   --color-surface: #edf1f4;
   --color-surface-alt: #dde5ed;
-  --color-white: #ffffff;
-  --color-accent: #3b82f6;
+  --color-surface-blue: #e2f5ff;
   --color-success: #10b981;
+  --color-danger: #f51c23;
   --color-border: #dde5ed;
 
   --font-heading: var(--font-bricolage);
   --font-body: var(--font-inter);
+  --font-display: var(--font-inter);
+  --font-accent: var(--font-geist);
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 30px;
+
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.06);
+  --shadow-card-hover: 0 8px 40px rgba(0, 153, 255, 0.12);
+  --shadow-button: 0 4px 14px rgba(0, 153, 255, 0.25);
+  --shadow-glow: 0 0 80px rgba(0, 153, 255, 0.15);
+
+  --max-width-container: 1280px;
+  --max-width-content: 960px;
+  --max-width-narrow: 720px;
+
+  --text-caption: 14px;
+  --text-body-sm: 16px;
+  --text-body: 18px;
+  --text-body-lg: 20px;
 }
 
 * {
@@ -26,9 +52,11 @@ html {
 }
 
 body {
-  background: var(--color-white);
-  color: var(--color-dark);
+  background: #ffffff;
+  color: #1d1d1d;
   font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -39,6 +67,50 @@ h4,
 h5,
 h6 {
   font-family: var(--font-heading), system-ui, sans-serif;
+}
+
+/* ─── Reusable gradient / glow utilities (CSS-owned, no CDN assets) ─── */
+.gradient-hero {
+  background: linear-gradient(180deg, #e2f5ff 0%, #edf1f4 45%, #ffffff 100%);
+}
+
+.gradient-hero-glow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 70% 55% at 50% -10%,
+    rgba(0, 153, 255, 0.14) 0%,
+    transparent 65%
+  );
+  pointer-events: none;
+}
+
+.glass-badge {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(221, 229, 237, 0.9);
+}
+
+.card-surface {
+  background: #ffffff;
+  border: 1px solid #dde5ed;
+  border-radius: 20px;
+  box-shadow: var(--shadow-card);
+}
+
+.text-hero {
+  font-size: clamp(3.25rem, 8vw, 5.375rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+.text-section-title {
+  font-size: clamp(2rem, 5vw, 3.75rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 
 @keyframes marquee {
@@ -60,7 +132,7 @@ h6 {
     transform: translateY(0);
   }
   50% {
-    transform: translateY(-12px);
+    transform: translateY(-10px);
   }
 }
 
@@ -68,12 +140,16 @@ h6 {
   animation: float 6s ease-in-out infinite;
 }
 
-.gradient-hero {
-  background: linear-gradient(180deg, #e8f4ff 0%, #edf1f4 40%, #ffffff 100%);
+@keyframes pulse-glow {
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 0.85;
+  }
 }
 
-.glass-card {
-  background: rgba(255, 255, 255, 0.8);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(221, 229, 237, 0.8);
+.animate-pulse-glow {
+  animation: pulse-glow 4s ease-in-out infinite;
 }

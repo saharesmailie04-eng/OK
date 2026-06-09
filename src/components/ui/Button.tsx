@@ -12,17 +12,17 @@ type ButtonProps = {
 
 const variants = {
   primary:
-    "bg-primary text-white hover:bg-primary-dark shadow-sm shadow-primary/25",
-  secondary: "bg-dark text-white hover:bg-dark/90",
+    "bg-primary text-white hover:bg-primary-dark shadow-button border border-transparent",
+  secondary: "bg-dark text-white hover:bg-dark-soft",
   outline:
-    "border border-border bg-white text-dark hover:bg-surface",
+    "border border-surface-alt bg-white text-dark hover:bg-surface hover:border-body/20",
   ghost: "text-body hover:text-dark hover:bg-surface",
 };
 
 const sizes = {
-  sm: "px-4 py-2 text-sm",
-  md: "px-6 py-2.5 text-sm",
-  lg: "px-8 py-3.5 text-base",
+  sm: "px-[30px] py-[10px] text-caption",
+  md: "px-[30px] py-3 text-body-sm",
+  lg: "pl-[30px] pr-[54px] py-3 text-body-sm",
 };
 
 export function Button({
@@ -34,7 +34,7 @@ export function Button({
   onClick,
 }: ButtonProps) {
   const classes = cn(
-    "inline-flex items-center justify-center gap-2 rounded-full font-medium transition-all duration-200",
+    "inline-flex items-center justify-center gap-2 rounded-xl font-semibold transition-all duration-200",
     variants[variant],
     sizes[size],
     className,

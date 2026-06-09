@@ -1,8 +1,8 @@
 export const siteConfig = {
-  name: "FintechX",
+  name: "Pawth",
   description:
-    "Optimize your investments with AI-driven analysis, real-time tracking, and intelligent recommendations.",
-  email: "support@yourbrand.com",
+    "The all-in-one pet care platform — track health, vet visits, and daily routines with AI-powered insights.",
+  email: "hello@pawth.com",
 };
 
 export const navLinks = [
@@ -16,225 +16,225 @@ export const navLinks = [
 
 export const heroBadges = [
   "4.9/5 Rating",
-  "Bank-level security",
-  "Real-time AI insights",
+  "Vet-approved records",
+  "Real-time health insights",
 ];
 
 export const comparisonChallenges = [
-  "Financial data is spread across platforms and is hard to understand",
-  "Lack of clear direction for buy, hold, or sell decisions",
-  "Tracking investments manually takes time and effort",
-  "Decisions based on incomplete or outdated information",
+  "Pet health records scattered across vets, apps, and paper",
+  "No clear picture of what your pet needs day to day",
+  "Tracking meds, walks, and meals is a manual chore",
+  "Decisions made without full health history on hand",
 ];
 
 export const comparisonStats = [
-  { value: "68%", label: "Financial data confusion" },
-  { value: "55%", label: "Poor data understanding" },
+  { value: "68%", label: "Pet health data confusion" },
+  { value: "55%", label: "Missed care reminders" },
 ];
 
 export const features = [
   {
-    title: "Advanced risk analysis",
+    title: "Health monitoring",
     items: [
-      "Real-time risk scoring",
-      "Portfolio volatility tracking",
-      "Predictive risk alerts",
+      "Daily wellness scoring",
+      "Symptom pattern detection",
+      "Vet-ready health reports",
     ],
-    tag: "Risk",
+    tag: "Health",
   },
   {
-    title: "Market insights",
+    title: "Activity insights",
     items: [
-      "Real-time market data",
-      "Predictive analysis",
-      "Sector performance tracking",
+      "Walk & play tracking",
+      "Breed-specific benchmarks",
+      "Behavior trend alerts",
     ],
-    tag: "Insights",
+    tag: "Activity",
   },
   {
-    title: "Portfolio tracking",
+    title: "Pet profiles",
     description:
-      "See your entire financial picture in one place with performance attribution and gain/loss analysis.",
-    tag: "Portfolio",
+      "See every pet's full picture in one place — vaccines, allergies, weight history, and care notes.",
+    tag: "Profiles",
   },
   {
-    title: "AI-powered insights",
+    title: "AI-powered care",
     description:
-      "Real-time market data and predictive analysis to guide smarter buy, hold, or sell decisions.",
+      "Smart reminders and personalized recommendations based on your pet's breed, age, and history.",
     tag: "AI",
   },
   {
     title: "Smart alerts",
     description:
-      "Get notified instantly when markets shift or your portfolio needs attention.",
+      "Never miss a vet appointment, medication dose, or feeding time again.",
     tag: "Alerts",
   },
 ];
 
 export const overviewBenefits = [
   {
-    title: "All your work in one place",
+    title: "All your pets in one place",
     description:
-      "Bring all your tasks, projects, and updates together in one clear, unified view.",
+      "Bring health records, schedules, and updates together in one clear, unified view.",
   },
   {
-    title: "Make progress faster",
+    title: "Act on insights faster",
     description:
-      "Access key insights instantly and act without delays or unnecessary steps.",
+      "Access key health data instantly and share it with your vet without delays.",
   },
   {
-    title: "Built for better focus",
+    title: "Built for busy pet parents",
     description:
-      "A clean interface that helps you stay focused and keep everything simple.",
+      "A clean interface that keeps care simple so you can focus on your pets.",
   },
 ];
 
 export const steps = [
   {
     number: "01",
-    title: "Connect your accounts",
+    title: "Add your pets",
     description:
-      "Securely link your bank, trading, and investment accounts.",
+      "Create profiles with breed, age, medical history, and care preferences.",
   },
   {
     number: "02",
-    title: "AI analyzes your data",
+    title: "AI learns their needs",
     description:
-      "Our AI processes your portfolio and identifies opportunities and risks.",
+      "Pawth analyzes routines and health data to surface personalized care insights.",
   },
   {
     number: "03",
-    title: "Get clear insights",
+    title: "Stay ahead of care",
     description:
-      "Receive actionable recommendations to invest with confidence.",
+      "Get reminders, health scores, and vet-ready reports — all in one app.",
   },
 ];
 
 export const securityFeatures = [
   "End-to-end encryption",
-  "Secure data infrastructure",
+  "Secure health records",
   "Privacy-first approach",
-  "Compliance standards",
+  "Vet compliance standards",
 ];
 
 export const useCases = [
   {
-    title: "Individual investors",
+    title: "Pet parents",
     description:
-      "Track your portfolio, get AI insights, and make smarter investment decisions without relying on guesswork.",
+      "Track your pet's health, get AI insights, and never miss a vet visit or medication dose.",
     stat: "+32% Faster",
-    statLabel: "Decision-making with AI insights",
+    statLabel: "Care decisions with AI insights",
   },
   {
-    title: "Financial teams",
+    title: "Multi-pet households",
     description:
-      "Collaborate on financial strategies, monitor investments, and make data-driven decisions at scale.",
+      "Manage every pet's schedule, records, and routines from a single dashboard.",
     stat: "Real-Time",
-    statLabel: "Collaboration across all investment data",
+    statLabel: "Sync across all pet profiles",
   },
   {
-    title: "Wealth managers",
+    title: "Veterinary teams",
     description:
-      "Manage multiple client portfolios efficiently with real-time data, risk analysis, and performance tracking.",
+      "Access complete patient histories, share records securely, and reduce admin overhead.",
     stat: "10+",
-    statLabel: "Portfolios managed from a single dashboard",
+    statLabel: "Patients managed per dashboard",
   },
   {
-    title: "Active traders",
+    title: "Pet sitters & walkers",
     description:
-      "Stay ahead of market movements with real-time alerts and AI-powered signals for quick decisions.",
+      "Stay on top of feeding schedules, meds, and emergency contacts for every pet you care for.",
     stat: "Up to 2X",
-    statLabel: "Better goal tracking and portfolio growth",
+    statLabel: "Better routine adherence",
   },
 ];
 
 export const integrations = [
-  "Plaid",
-  "Stripe",
-  "QuickBooks",
-  "Salesforce",
-  "Slack",
+  "Apple Health",
+  "FitBark",
+  "Whistle",
+  "Rover",
+  "Chewy",
+  "PetDesk",
+  "Vetspire",
+  "Google Calendar",
   "Zapier",
-  "Coinbase",
-  "Robinhood",
-  "Fidelity",
-  "Schwab",
-  "Bloomberg",
-  "TradingView",
+  "Slack",
+  "Stripe",
+  "Twilio",
 ];
 
 export const stats = [
   {
-    label: "Active investors",
+    label: "Active pet parents",
     value: "10,000+",
-    description: "Users managing portfolios with AI insights.",
+    description: "Users managing pet care with Pawth.",
   },
   {
-    label: "Assets tracked",
-    value: "$250M+",
-    description: "In investments monitored across the platform.",
+    label: "Pets tracked",
+    value: "25,000+",
+    description: "Profiles monitored across the platform.",
   },
   {
     label: "Platform uptime",
     value: "99.9%",
-    description: "Reliable access to your financial intelligence.",
+    description: "Reliable access to your pet's health data.",
   },
   {
-    label: "Markets covered",
+    label: "Vet partners",
     value: "120+",
-    description: "Global financial markets analyzed in real time.",
+    description: "Clinics integrated for seamless record sharing.",
   },
   {
-    label: "AI insights generated",
+    label: "Care reminders sent",
     value: "1M+",
-    description: "Data-driven signals delivered every month.",
+    description: "Helpful nudges delivered every month.",
   },
 ];
 
 export const testimonials = [
   {
     quote:
-      "This platform helped me understand my portfolio in ways I couldn't before. The insights are clear and actually useful.",
+      "Pawth helped me understand Luna's health patterns in ways I never could before. The insights are clear and actually useful.",
     name: "David Miller",
-    role: "Individual Investor",
+    role: "Dog Parent",
   },
   {
     quote:
-      "Managing multiple portfolios is much easier now. The risk analysis tools save us hours every week.",
+      "Managing three cats' meds and vet visits is so much easier now. The reminders alone save me hours every week.",
     name: "Sarah Thompson",
-    role: "Wealth Manager",
+    role: "Multi-Pet Parent",
   },
   {
     quote:
-      "The real-time insights and alerts help me react faster to market changes. It's become part of my daily workflow.",
+      "The health reports help me walk into vet appointments prepared. It's become part of my routine.",
     name: "Michael Chen",
-    role: "Active Trader",
+    role: "Pet Parent",
   },
   {
     quote:
-      "The data visualization and analytics tools make complex financial information far easier to interpret.",
+      "The dashboard makes complex health data far easier to understand and share with our clinic.",
     name: "Emily Rodriguez",
-    role: "Financial Analyst",
+    role: "Veterinary Assistant",
   },
   {
     quote:
-      "The insights are clear and actionable. It helps me track performance and make better investment decisions every day.",
+      "Clear, actionable insights every day. I track weight, activity, and meds all in one place.",
     name: "Daniel Carter",
-    role: "Portfolio Manager",
+    role: "Pet Sitter",
   },
 ];
 
 export const pricingPlans = [
   {
     name: "Starter",
-    badge: "Best for individual investors",
-    price: 19,
+    badge: "Best for one pet",
+    price: 9,
     features: [
-      "Connect up to 5 investment accounts",
-      "Portfolio performance tracking",
+      "Up to 2 pet profiles",
+      "Health & activity tracking",
       "Basic AI insights",
-      "Market updates & alerts",
-      "Real-time price alerts",
+      "Care reminders & alerts",
+      "Vet record storage",
       "Email support",
     ],
     cta: "Get started",
@@ -242,14 +242,14 @@ export const pricingPlans = [
   },
   {
     name: "Pro",
-    badge: "Best for active investors",
-    price: 39,
+    badge: "Best for multi-pet homes",
+    price: 19,
     features: [
-      "Unlimited account connections",
-      "Advanced AI investment insights",
-      "Portfolio risk analysis",
+      "Unlimited pet profiles",
+      "Advanced AI health insights",
+      "Vet-ready health reports",
       "Smart alerts & automation",
-      "Historical performance analytics",
+      "Family sharing",
       "Priority support",
     ],
     cta: "Get started",
@@ -257,10 +257,10 @@ export const pricingPlans = [
   },
   {
     name: "Enterprise",
-    badge: "Custom solution",
+    badge: "For clinics & teams",
     price: null,
     description:
-      "Need a custom solution for your organization? Talk with our team to design a plan for your needs.",
+      "Need a custom solution for your clinic or pet care business? Talk with our team.",
     features: [],
     cta: "Contact sales",
     popular: false,
@@ -269,29 +269,29 @@ export const pricingPlans = [
 
 export const faqs = [
   {
-    question: "How secure is my financial data?",
+    question: "How secure is my pet's health data?",
     answer:
-      "Your data is protected with industry-standard encryption and secure infrastructure. We follow strict security practices to ensure your financial information remains private and safe.",
+      "Your data is protected with industry-standard encryption and secure infrastructure. We follow strict privacy practices so your pet's health information stays safe.",
   },
   {
-    question: "Can I connect multiple investment accounts?",
+    question: "Can I manage multiple pets?",
     answer:
-      "Yes. Depending on your plan, you can connect multiple bank, trading, and investment accounts to get a unified view of your entire portfolio.",
+      "Yes. Depending on your plan, you can create profiles for all your pets and manage their health, schedules, and records from one dashboard.",
   },
   {
     question: "How do the AI insights work?",
     answer:
-      "Our AI analyzes your portfolio data, market trends, and risk factors to generate personalized insights and recommendations for smarter investment decisions.",
+      "Pawth analyzes your pet's activity, health history, and breed-specific data to generate personalized care recommendations and reminders.",
   },
   {
     question: "Is a trial available before subscribing?",
     answer:
-      "Yes. We offer a 7-day free trial with no credit card required. You can cancel anytime during or after the trial period.",
+      "Yes. We offer a 7-day free trial with no credit card required. You can cancel anytime.",
   },
   {
-    question: "Do you offer plans for financial teams or organizations?",
+    question: "Do you offer plans for veterinary clinics?",
     answer:
-      "Absolutely. Our Enterprise plan is designed for financial teams and organizations that need custom integrations, dedicated support, and advanced collaboration features.",
+      "Absolutely. Our Enterprise plan is designed for clinics and pet care businesses that need custom integrations and team collaboration.",
   },
 ];
 

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Bricolage_Grotesque, Inter } from "next/font/google";
+import { Geist } from "next/font/google";
 import "./globals.css";
 
 const bricolage = Bricolage_Grotesque({
@@ -13,14 +14,20 @@ const inter = Inter({
   variable: "--font-inter",
 });
 
+const geist = Geist({
+  subsets: ["latin"],
+  variable: "--font-geist",
+  weight: ["400", "500", "600", "700"],
+});
+
 export const metadata: Metadata = {
-  title: "FintechX – AI Finance & Investment Platform",
+  title: "Pawth – Pet Care Platform",
   description:
-    "Optimize your investments with AI-driven analysis, real-time tracking, and intelligent recommendations.",
+    "The all-in-one pet care platform — track health, vet visits, and daily routines with AI-powered insights.",
   openGraph: {
-    title: "FintechX – AI Finance & Investment Platform",
+    title: "Pawth – Pet Care Platform",
     description:
-      "Optimize your investments with AI-driven analysis, real-time tracking, and intelligent recommendations.",
+      "The all-in-one pet care platform — track health, vet visits, and daily routines with AI-powered insights.",
     type: "website",
   },
 };
@@ -31,7 +38,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${bricolage.variable} ${inter.variable}`}>
+    <html
+      lang="en"
+      className={`${bricolage.variable} ${inter.variable} ${geist.variable}`}
+    >
       <body className="antialiased">{children}</body>
     </html>
   );

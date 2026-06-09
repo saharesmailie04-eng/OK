@@ -18,21 +18,21 @@ export function SectionHeader({
   return (
     <div
       className={cn(
-        "max-w-3xl",
+        "max-w-content",
         align === "center" && "mx-auto text-center",
         className,
       )}
     >
       {eyebrow && (
-        <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-primary">
+        <p className="mb-4 text-caption font-semibold uppercase tracking-wider text-primary">
           {eyebrow}
         </p>
       )}
-      <h2 className="text-3xl font-bold tracking-tight text-dark sm:text-4xl lg:text-5xl">
-        {title}
-      </h2>
+      <h2 className="text-section-title text-dark">{title}</h2>
       {description && (
-        <p className="mt-4 text-lg leading-relaxed text-body">{description}</p>
+        <p className="mt-4 text-body leading-relaxed text-body sm:text-[18px]">
+          {description}
+        </p>
       )}
     </div>
   );

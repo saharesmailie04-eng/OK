@@ -12,7 +12,7 @@ export function Comparison() {
         <AnimateIn>
           <SectionHeader
             title="Smarter decisions start with clear data"
-            description="See how FintechX transforms the way you manage and understand your investments."
+            description="See how Pawth transforms the way you manage and understand your pet's health."
           />
         </AnimateIn>
 
@@ -21,7 +21,7 @@ export function Comparison() {
             <div className="rounded-3xl border border-border bg-surface p-8">
               <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-white px-4 py-1.5 text-sm font-semibold text-body">
                 <X size={14} className="text-red-500" />
-                Before FintechX
+                Before Pawth
               </div>
               <h3 className="text-xl font-bold text-dark">
                 Challenges of managing investments today
@@ -56,7 +56,7 @@ export function Comparison() {
             <div className="rounded-3xl border border-primary/20 bg-gradient-to-br from-primary/5 to-accent/5 p-8">
               <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-primary/10 px-4 py-1.5 text-sm font-semibold text-primary">
                 <Check size={14} />
-                After FintechX
+                After Pawth
               </div>
               <h3 className="text-xl font-bold text-dark">
                 One platform for complete financial clarity

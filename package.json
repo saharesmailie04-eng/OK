@@ -1,12 +1,17 @@
 {
-  "name": "fintechx",
+  "name": "pawth",
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
+    "dev": "next dev --hostname 0.0.0.0 -p 3000",
     "build": "next build",
-    "start": "next start",
+    "build:pages": "GITHUB_PAGES=true next build",
+    "start": "next start --hostname 0.0.0.0 -p 3000",
+    "preview": "npm run build && npm run start",
     "lint": "next lint"
+  },
+  "engines": {
+    "node": ">=18.18.0"
   },
   "dependencies": {
     "clsx": "^2.1.1",
