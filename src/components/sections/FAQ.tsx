@@ -32,7 +32,7 @@ export function FAQ() {
                 <p className="mt-2 text-sm text-body">
                   Reach out, and our team will guide you.
                 </p>
-                <Button href="mailto:support@yourbrand.com" className="mt-6">
+                <Button href="mailto:hello@pawth.com" className="mt-6">
                   Talk to our team
                 </Button>
               </div>
