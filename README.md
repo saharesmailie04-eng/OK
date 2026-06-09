@@ -13,7 +13,18 @@ npm run dev
 
 Open **http://localhost:3000**
 
-> If the page won't load, make sure you're on the `cursor/fintechx-rebuild-f75c` branch and ran `npm install` first.
+## Live link (one-time setup)
+
+There is no public URL until GitHub Pages is enabled:
+
+1. Open **https://github.com/saharesmailie04-eng/OK/settings/pages**
+2. Under **Build and deployment → Source**, choose **Deploy from a branch**
+3. Branch: **`gh-pages`** · Folder: **`/ (root)`** · Save
+4. Wait ~1 minute, then open:
+
+**https://saharesmailie04-eng.github.io/OK/**
+
+> `localhost` only works on your machine while `npm run dev` is running — it is not a shareable link.
 
 ## Workflow
 
