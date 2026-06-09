@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #0099ff;
+  --color-primary-dark: #0077cc;
+  --color-dark: #1d1d1d;
+  --color-body: #4d585f;
+  --color-muted: #94a3b8;
+  --color-surface: #edf1f4;
+  --color-surface-alt: #dde5ed;
+  --color-white: #ffffff;
+  --color-accent: #3b82f6;
+  --color-success: #10b981;
+  --color-border: #dde5ed;
+
+  --font-heading: var(--font-bricolage);
+  --font-body: var(--font-inter);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-white);
+  color: var(--color-dark);
+  font-family: var(--font-body), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading), system-ui, sans-serif;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.gradient-hero {
+  background: linear-gradient(180deg, #e8f4ff 0%, #edf1f4 40%, #ffffff 100%);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(221, 229, 237, 0.8);
+}
